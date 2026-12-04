@@ -5,6 +5,7 @@
   --section-blue: #264f78;
   --link-blue: #1764a1;
   --highlight-bg: #FFF3E8;
+    --section-divider: #cbd5e1;
   --divider: #e5e9ef;
 
   color-scheme: light;
@@ -79,7 +80,7 @@ section { margin-top: 38px; }
 h2 {
   margin: 0 0 14px;
   padding-bottom: 6px;
-  border-bottom: 1px solid var(--divider);
+  border-bottom: 1px solid var(--section-divider);
   color: var(--section-blue);
   font-size: 22px;
   font-weight: 700;
